@@ -35,4 +35,4 @@ http://ingenious-ark.ru/PersonStatsAll/key1=value1&key2&key2=value2
 
 **Принимаемые параметры:**
 * **site** - (string) имя сайта;
-* **persons** - (string) имя персоны;
+* **person** - (string) имя персоны;
