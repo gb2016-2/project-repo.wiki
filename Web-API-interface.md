@@ -16,8 +16,8 @@ http://ingenious-ark.ru/имя_метода/?key1=value1&key2=value2&format=json
 Параметр является не обязательным и по умолчанию будет использоваться формат json.
 
 **Методы:**
-* **PersonStatsAll - Для вывода общих статистических данных.
-* **PersonStatsByDate - Для вывода статистических данных за определённый период.
+* **PersonStatsAll** - Для вывода общих статистических данных.
+* **PersonStatsByDate** - Для вывода статистических данных за определённый период.
 * **AdminPersonesAll** - ...
 * **AdminAddPerson** - ...
 * **AdminUpdatePerson** - ...
