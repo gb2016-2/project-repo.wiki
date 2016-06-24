@@ -5,7 +5,8 @@
 * **PUT** - Для обновления информации в справочниках.
 * **DELETE** - Для удаления элементов из справочников.
 
-Строка запроса должна быть вида: http://ingenious-ark.ru/<имя метода>/?key1=value1&key2=value2&format=json
+Строка запроса должна быть вида: http://ingenious-ark.ru/имя_метода/?key1=value1&key2=value2&format=json
+
 **Поддерживаются форматы:**
 * json;
 * xml.
