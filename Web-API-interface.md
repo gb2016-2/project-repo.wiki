@@ -6,6 +6,7 @@
 * **DELETE** - Для удаления элементов из справочников.
 
 Строка запроса должна быть вида:
+
 http://ingenious-ark.ru/имя_метода/?key1=value1&key2=value2&format=json
 
 **Поддерживаются форматы:**
@@ -29,6 +30,7 @@ http://ingenious-ark.ru/имя_метода/?key1=value1&key2=value2&format=json
 ### Описание методов и их параметров
 **PersonStatsAll:**
 Строка запроса должна иметь вид
+
 http://ingenious-ark.ru/PersonStatsAll/key1=value1&key2&key2=value2
 
 **Принимаемые параметры:**
